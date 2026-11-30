@@ -1,7 +1,7 @@
 class Cashier {
 public:
     int k = 0 , percent , mod;
-    unordered_map<int,int> mpp;
+    vector<int> mpp = vector<int>(201);
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
         percent = discount;
         mod = n;
