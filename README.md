@@ -398,6 +398,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3527-find-the-most-common-response](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3527-find-the-most-common-response) |
 | [3707-equal-score-substrings](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3707-equal-score-substrings) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3941-password-strength) |
 ## Sliding Window
 |  |
@@ -717,6 +718,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
