@@ -84,6 +84,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0977-squares-of-a-sorted-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1051-height-checker](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1051-height-checker) |
 | [1219-path-with-maximum-gold](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1219-path-with-maximum-gold) |
 | [1254-number-of-closed-islands](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
@@ -846,6 +847,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0473-matchsticks-to-square](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0957-prison-cells-after-n-days](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0957-prison-cells-after-n-days) |
+| [1018-binary-prefix-divisible-by-5](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2568-minimum-impossible-or](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2568-minimum-impossible-or) |
