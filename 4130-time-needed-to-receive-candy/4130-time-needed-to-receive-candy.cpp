@@ -1,16 +1,13 @@
 class Solution {
 public:
     int candyDistribution(int numAdults, int numChildren) {
-        int timea = (numAdults-1)/4;
-        for(int i = 0 ; i <= 100; i++){
-            numChildren -= 8;
-            if(numAdults >= 4)  numAdults -= 4;
-            else{
-                numChildren -= (4 - numAdults);
-                numAdults = 0;
-            }
-            if(numChildren < 0) return i*5;
-        }
-        return -1;
+        int x = min(numAdults / 4, numChildren / 8);
+        if(x < numAdults / 4)    return x * 5;
+        numAdults -= x * 4;
+        numChildren -= x * 8;
+        int c = 12 - numAdults;
+        if (numChildren < c)    return x * 5;
+        numChildren -= c;
+        return (x + 1 + numChildren / 12) * 5;
     }
 };
