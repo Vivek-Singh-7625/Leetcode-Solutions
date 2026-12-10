@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        unordered_map<int,int> mpp;
+        vector<int> mpp(1e6+1);
         int k = 0;
         for(int x : nums)   mpp[x] = k++;
         for(auto a : operations){
