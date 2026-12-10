@@ -1,7 +1,7 @@
 class Solution {
 public:
+    int mpp[1000001];
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
-        vector<int> mpp(1e6+1);
         int k = 0;
         for(int x : nums)   mpp[x] = k++;
         for(auto a : operations){
