@@ -5,13 +5,9 @@ public:
         int k = 0;
         for(int x : nums)   mpp[x] = k++;
         for(auto a : operations){
+            nums[mpp[a[0]]] = a[1];
             mpp[a[1]] = mpp[a[0]];
             mpp[a[0]] = -1;
-        }
-        for(auto& [k,v] : mpp){
-            if(v >= 0){
-                nums[v] = k;
-            }
         }
         return nums;
     }
