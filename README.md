@@ -114,6 +114,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2256-minimum-average-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -392,6 +393,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
