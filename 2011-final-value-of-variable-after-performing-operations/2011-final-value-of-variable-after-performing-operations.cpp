@@ -3,8 +3,7 @@ public:
     int finalValueAfterOperations(vector<string>& operations) {
         int ans = 0;
         for(auto& p : operations){
-            if(p[0] == '+' or p[2] == '+')  ans++;
-            else    ans--;
+            ans += (p[1] == '+' ? 1 : -1);
         }
         return ans;
     }
