@@ -115,6 +115,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2256-minimum-average-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -452,6 +453,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [4054-count-shadow-pairs-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4054-count-shadow-pairs-i) |
 ## Design
 |  |
@@ -901,6 +903,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0042-trapping-rain-water](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0503-next-greater-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [4054-count-shadow-pairs-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4054-count-shadow-pairs-i) |
 ## Depth-First Search
 |  |
