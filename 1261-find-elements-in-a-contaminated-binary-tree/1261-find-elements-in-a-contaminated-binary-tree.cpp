@@ -11,25 +11,28 @@
  */
 class FindElements {
 public:
-    vector<bool> p = vector<bool>(1e6+1); 
+    vector<bool> p = vector<bool>(1e6+1);
+
     FindElements(TreeNode* root) {
         root->val = 0;
         p[0] = true;
-        fix(root,0);
+        fix(root, 0);
     }
-    void fix(TreeNode* root , int v){
-        int x;
-        if(root->left){
+    void fix(TreeNode* root, long long v) {
+        long long x;
+        if(root->left) {
             x = v*2 + 1;
-            root->left->val = x;
-            if(x <= 1e6) p[x] = true;
-            fix(root->left,x);
+            if(x <= 1e6) {
+                p[x] = true;
+                fix(root->left, x);
+            }
         }
-        if(root->right){
+        if(root->right) {
             x = v*2 + 2;
-            root->right->val = x;
-            if(x <= 1e6) p[x] = true;
-            fix(root->right,x);
+            if(x <= 1e6) {
+                p[x] = true;
+                fix(root->right, x);
+            }
         }
     }
     bool find(int x) {
