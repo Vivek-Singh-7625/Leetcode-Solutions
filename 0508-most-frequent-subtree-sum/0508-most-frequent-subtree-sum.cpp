@@ -12,25 +12,21 @@
 class Solution {
 public:
     unordered_map<int,int> mpp;
+    int t = 0;
     vector<int> findFrequentTreeSum(TreeNode* root) {
-        vector<int> ans;
         mst(root);
-        int t = 0;
-        for(auto& [k,v] : mpp)  t = max(v,t);
+        vector<int> ans;
         for(auto& [k,v] : mpp){
-            if(v == t)  ans.push_back(k);
+            if(v == t) ans.push_back(k);
         }
         return ans;
     }
-    void mst(TreeNode* root){
-        if(root->left){
-            mst(root->left);
-            root->val += root->left->val;
-        }
-        if(root->right){
-            mst(root->right);
-            root->val += root->right->val;
-        }
-        mpp[root->val]++;
+
+    int mst(TreeNode* root){
+        if(!root) return 0;
+        int sum = root->val + mst(root->left) + mst(root->right);
+        mpp[sum]++;
+        t = max(t, mpp[sum]);
+        return sum;
     }
 };
