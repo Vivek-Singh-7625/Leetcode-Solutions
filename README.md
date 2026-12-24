@@ -195,6 +195,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0491-non-decreasing-subsequences](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0500-keyboard-row) |
+| [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0523-continuous-subarray-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0535-encode-and-decode-tinyurl) |
 | [0560-subarray-sum-equals-k](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -847,6 +848,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0098-validate-binary-search-tree](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0450-delete-node-in-a-bst](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
+| [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0513-find-bottom-left-tree-value](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
@@ -867,6 +869,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0098-validate-binary-search-tree](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0450-delete-node-in-a-bst](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
+| [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0513-find-bottom-left-tree-value](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
@@ -926,6 +929,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0200-number-of-islands](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0419-battleships-in-a-board) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
 | [0513-find-bottom-left-tree-value](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
@@ -1155,4 +1159,8 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
+## DP on Trees
+|  |
+| ------- |
+| [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
 <!---LeetCode Topics End-->
