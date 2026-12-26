@@ -284,6 +284,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0478-generate-random-point-in-a-circle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 | [0523-continuous-subarray-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
@@ -1015,6 +1016,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0398-random-pick-index) |
+| [0478-generate-random-point-in-a-circle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 ## Trie
 |  |
 | ------- |
@@ -1043,6 +1045,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
+| [0478-generate-random-point-in-a-circle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 | [0836-rectangle-overlap](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Sweep Line
@@ -1174,4 +1177,8 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0508-most-frequent-subtree-sum) |
+## Rejection Sampling
+|  |
+| ------- |
+| [0478-generate-random-point-in-a-circle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 <!---LeetCode Topics End-->
