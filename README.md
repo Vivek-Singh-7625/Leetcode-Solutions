@@ -329,6 +329,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3875-construct-uniform-parity-array-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
@@ -426,6 +427,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3707-equal-score-substrings](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3707-equal-score-substrings) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3941-password-strength) |
 ## Sliding Window
 |  |
@@ -826,6 +828,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3498-reverse-degree-of-a-string](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Matrix
 |  |
