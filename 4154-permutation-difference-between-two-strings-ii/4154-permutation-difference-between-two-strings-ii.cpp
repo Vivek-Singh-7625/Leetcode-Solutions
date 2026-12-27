@@ -1,17 +1,14 @@
 class Solution {
 public:
     long long findPermutationDifference(string s, string t) {
-        int n = s.length();
-        vector<vector<int>> ss(26) , ts(26);
-        for(int i = 0 ; i < n ; i++){
-            ss[s[i]-'a'].push_back(i);
-            ts[t[i]-'a'].push_back(i);
-        }
+        vector<vector<int>> pos(26);
+        for(int i = 0; i < t.size(); i++)   pos[s[i]-'a'].push_back(i);
+        vector<int> idx(26, 0);
         long long ans = 0;
-        for(int i = 0 ; i < 26 ; i++){
-            for(int j = 0 ; j < ss[i].size() ; j++){
-                ans += abs(ss[i][j] - ts[i][j]);
-            }
+
+        for(int i = 0; i < s.size(); i++) {
+            int j = t[i]-'a';
+            ans += abs(i - pos[j][idx[j]++]);
         }
         return ans;
     }
