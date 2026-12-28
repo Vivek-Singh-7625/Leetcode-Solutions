@@ -167,6 +167,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3903-smallest-stable-index-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 | [4054-count-shadow-pairs-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4054-count-shadow-pairs-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -697,6 +698,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3903-smallest-stable-index-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Brainteaser
 |  |
 | ------- |
