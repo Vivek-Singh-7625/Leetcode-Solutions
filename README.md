@@ -142,6 +142,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3527-find-the-most-common-response](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3527-find-the-most-common-response) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
@@ -530,6 +531,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [2708-maximum-strength-of-a-group](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2708-maximum-strength-of-a-group) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -921,6 +923,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3315-construct-the-minimum-bitwise-array-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -1113,6 +1116,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Primality Test
 |  |
 | ------- |
@@ -1158,6 +1162,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 | ------- |
 | [0547-number-of-provinces](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [2685-count-the-number-of-complete-components](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Dancing Links
 |  |
 | ------- |
@@ -1186,4 +1191,8 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [0478-generate-random-point-in-a-circle](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
