@@ -1165,6 +1165,7 @@ Collection of LeetCode problem solutions with explanations, optimized approaches
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Vivek-Singh-7625/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Dancing Links
